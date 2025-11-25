@@ -1,0 +1,19 @@
+[profile.default]
+src = "src"
+out = "out"
+libs = ["lib"]
+
+remappings = [
+    '@openzeppelin/=lib/openzeppelin-contracts/',
+    '@ccip=lib/ccip/',
+    '@chainlink-local/=lib/chainlink-local/',
+    '@chainlink/local/=lib/chainlink-local/',
+]
+
+
+[rpc_endpoints]
+sepolia_eth = "https://eth-sepolia.g.alchemy.com/v2/2SXL-tCbms07wsty-ADkJ"
+arb_sepolia = "https://arb-sepolia.g.alchemy.com/v2/2SXL-tCbms07wsty-ADkJ"
+
+
+# See more config options https://github.com/foundry-rs/foundry/blob/master/crates/config/README.md#all-options
