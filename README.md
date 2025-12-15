@@ -1,6 +1,6 @@
 # Cross-chain Rebase Token
 
-1. A protocol that allows users to deposit into a vault and in return, receiver rebase tokens that represent their underlying balsnce
+1. A protocol that allows users to deposit into a vault and in return, receive rebase tokens that represent their underlying balance
 2. Rebase token -> balance function is dynamic to show the increasing balance with time.
     - Balance increases linearly with time 
     - Mint tokens to our users every time they perform an action (minting, brurning or bridging)
